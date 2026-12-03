@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.tmp/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local debugging utilities
+check-db.cjs
+check-db2.cjs
+check-users.cjs
+debug-seed.cjs
+list-emps.cjs
+test-db-conn.cjs
+test-demo-seed.cjs
